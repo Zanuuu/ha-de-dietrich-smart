@@ -1,5 +1,8 @@
 # Banc de test : pytest-homeassistant-custom-component 0.13.375 embarque homeassistant==2026.10.4.
 pytest-homeassistant-custom-component==0.13.375
 respx  # version fixée par pytest-homeassistant-custom-component
-ruff==0.17.5
+# habluetooth : version de package_constraints.txt de homeassistant 2026.10.4 ; pip ne lit pas ce
+# fichier, et habluetooth 10 retire recover_adapter, que le banc de test neutralise.
+habluetooth==7.1.2
+ruff==0.17.7
 mypy==2.4.1
