@@ -1,3 +1,10 @@
 {
-  "extends": ["local>homelab/platform/renovate"]
+  "extends": ["local>homelab/platform/renovate"],
+  "packageRules": [
+    {
+      "description": "habluetooth suit package_constraints.txt de Home Assistant : sa version se change avec pytest-homeassistant-custom-component",
+      "matchPackageNames": ["habluetooth"],
+      "enabled": false
+    }
+  ]
 }
