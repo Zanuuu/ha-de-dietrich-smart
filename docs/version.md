@@ -27,5 +27,5 @@ Un tag publié n'est jamais déplacé ni supprimé : une erreur se corrige par u
 - Dépôt GitHub **public** avec `hacs.json` : le Marketplace, qui remplace HACS depuis HA 2026.11,
   garde ce fichier et lit toujours `zip_release` et `filename`. Il ne lit que des données publiques,
   mais il lui faut une connexion GitHub pour ajouter un dépôt personnalisé et le tenir à jour.
-- Miroir GitLab → GitHub configuré avec un jeton GitHub (*Contents* et *Workflows* en écriture),
-  qui transmet aussi les tags.
+- Miroir GitLab → GitHub en SSH : clé générée par GitLab, posée sur GitHub en clé de déploiement
+  avec écriture. Il transmet aussi les tags.
